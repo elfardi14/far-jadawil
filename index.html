@@ -80,11 +80,11 @@ h2{font-size:clamp(26px,3.6vw,38px);font-weight:800;color:var(--navy);text-align
 .steps h3{font-size:19px;margin-bottom:6px;color:#fff}
 .steps p{color:#c3cfe6;font-size:15.5px}
 
-.video-wrap{max-width:400px;margin:auto;border-radius:28px;overflow:hidden;box-shadow:var(--shadow);
+.video-wrap{max-width:960px;margin:auto;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
   border:1px solid var(--line);background:#000}
-.video-wrap video{width:100%;display:block;aspect-ratio:9/16;object-fit:cover}
+.video-wrap video{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#000}
 
-.tabs{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-bottom:22px}
+.video-link{text-align:center;margin-top:16px}.video-link a{font-weight:800;color:var(--navy);text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px}.tabs{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-bottom:22px}
 .tabs button{font:inherit;font-weight:800;font-size:15px;background:#fff;color:var(--muted);
   border:1.5px solid var(--line);border-radius:999px;padding:9px 22px;cursor:pointer}
 .tabs button.active{background:var(--navy);color:#fff;border-color:var(--navy)}
@@ -145,7 +145,7 @@ footer{border-top:1px solid var(--line);padding:30px 20px 40px;text-align:center
       <a href="#how">{{ t.navHow }}</a>
       <a href="#features">{{ t.navFeatures }}</a>
       <a href="#screens">{{ t.navScreens }}</a>
-      <a href="#faq">{{ t.navFaq }}</a>
+      <a href="#video">{{ t.navVideo }}</a> <a href="#faq">{{ t.navFaq }}</a>
     </nav>
     <div class="nav-actions">
       <button class="lang" type="button" @click="toggleLang" :aria-label="t.langLabel">{{ lang === 'ar' ? 'Français' : 'العربية' }}</button>
@@ -225,7 +225,7 @@ footer{border-top:1px solid var(--line);padding:30px 20px 40px;text-align:center
       </figure>
     </section>
 
-    <section class="section" id="faq">
+    <section class="section" id="video"> <h2>{{ t.videoTitle }}</h2> <p class="lead">{{ t.videoLead }}</p> <div class="video-wrap"> <video controls preload="metadata" playsinline :poster="t.shots[0].src" width="1920" height="1080" :aria-label="t.videoTitle"> <source src="https://github.com/elfardi14/far-jadawil/releases/download/v3.7.2/FAR-3.7.2-How-to-use-1920x1080.mp4" type="video/mp4"> {{ t.videoFallback }} <a href="https://github.com/elfardi14/far-jadawil/releases/download/v3.7.2/FAR-3.7.2-How-to-use-1920x1080.mp4">{{ t.videoOpen }}</a> </video> </div> <p class="video-link"><a href="https://github.com/elfardi14/far-jadawil/releases/download/v3.7.2/FAR-3.7.2-How-to-use-1920x1080.mp4" target="_blank" rel="noopener">{{ t.videoOpen }}</a></p> </section> <section class="section" id="faq">
       <h2>{{ t.faqTitle }}</h2>
       <div class="faq">
         <details v-for="q in t.faq" :key="q.q">
@@ -265,7 +265,7 @@ const messages = {
     navHow: 'كيف يعمل',
     navFeatures: 'المزايا',
     navScreens: 'من البرنامج',
-    navFaq: 'الأسئلة',
+    navVideo: 'كيفية الاستعمال', navFaq: 'الأسئلة',
     langLabel: 'Changer de langue',
     cta: 'اطلب التجربة',
     download: '⬇ تحميل النسخة التجريبية',
@@ -298,8 +298,8 @@ const messages = {
       { icon: '⚖️', title: 'قيود مرنة', text: 'قيود القاعات والأساتذة والمواد، كل قيد قابل للتعطيل، مع قائمة تحقق قبل التوليد.' },
       { icon: '📝', title: 'حراسة الامتحانات', text: 'توزيع الحراسة على القاعات واستدعاءات رسمية لمركز الامتحان، جاهزة للطبع.' },
     ],
-    videoTitle: 'شاهدوه في العمل',
-    videoLead: 'من بنية المؤسسة إلى جدول مقفل في مكانه.',
+    videoTitle: 'كيفية الاستعمال',
+    videoLead: 'شاهدوا خطوات استعمال البرنامج، من بنية المؤسسة إلى الجداول الجاهزة للطبع.', videoOpen: 'فتح الفيديو مباشرة', videoFallback: 'متصفحكم لا يدعم تشغيل الفيديو هنا.',
     screensTitle: 'من داخل البرنامج',
     screensLead: 'اضغطوا على الصورة لتكبيرها.',
     zoom: 'تكبير الصورة',
@@ -332,7 +332,7 @@ const messages = {
     navHow: 'Fonctionnement',
     navFeatures: 'Fonctionnalités',
     navScreens: "L'application",
-    navFaq: 'FAQ',
+    navVideo: 'Tutoriel vidéo', navFaq: 'FAQ',
     langLabel: 'تغيير اللغة',
     cta: "Demander l'essai",
     download: '⬇ Télécharger la version d’essai',
@@ -365,8 +365,8 @@ const messages = {
       { icon: '⚖️', title: 'Contraintes flexibles', text: 'Contraintes des salles, enseignants et matières, chacune désactivable, avec contrôle avant génération.' },
       { icon: '📝', title: "Surveillance d'examens", text: 'Répartition de la surveillance et convocations officielles du centre d’examen, prêtes à imprimer.' },
     ],
-    videoTitle: 'Voyez-le en action',
-    videoLead: "De la structure de l'établissement à l'emploi du temps verrouillé.",
+    videoTitle: 'Comment l’utiliser',
+    videoLead: 'Regardez les étapes d’utilisation du logiciel, de la structure de l’établissement aux emplois du temps prêts à imprimer.', videoOpen: 'Ouvrir la vidéo directement', videoFallback: 'Votre navigateur ne peut pas lire la vidéo ici.',
     screensTitle: "Dans l'application",
     screensLead: "Cliquez sur l'image pour l'agrandir.",
     zoom: "Agrandir l'image",
