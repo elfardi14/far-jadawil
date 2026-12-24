@@ -259,6 +259,37 @@ footer{padding:34px 0 42px;margin-top:52px}
 .topbar,.hero-cta,.video-card .btn{display:none}
 .reveal.pre{opacity:1;transform:none}
 }
+
+/* Real screenshots v3 */
+.shot{margin:0}
+.shot-btn{display:block;width:100%;padding:0;border:1px solid var(--outline-variant);border-radius:20px;overflow:hidden;background:var(--card);cursor:zoom-in;box-shadow:0 14px 36px rgba(10,33,64,.14);transition:transform .2s,box-shadow .2s}
+.shot-btn:hover{transform:translateY(-3px);box-shadow:0 20px 44px rgba(10,33,64,.20)}
+.shot-btn img{display:block;width:100%;height:auto}
+.shot figcaption{margin-top:10px;font-weight:700;font-size:14.5px;color:var(--muted);text-align:center;line-height:1.6}
+.hero .shot figcaption{color:#B9CCE4}
+.hero-shot{position:relative;z-index:1}
+.step .shot{margin-top:18px}
+.step .shot-btn{border-radius:14px;box-shadow:0 8px 22px rgba(10,33,64,.12)}
+.step .shot figcaption{font-size:13.5px}
+.showcase{display:flex;flex-direction:column;gap:56px}
+.show-row{display:grid;grid-template-columns:1fr 1.15fr;gap:44px;align-items:center}
+.show-row.flip .show-txt{order:2}
+.show-txt .kicker{margin-bottom:12px}
+.show-txt h3{font-size:clamp(23px,2.8vw,31px);font-weight:900;line-height:1.4;margin-bottom:10px}
+.show-txt p{color:var(--muted);font-weight:600;font-size:17px;line-height:1.85}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.gallery .shot-btn{border-radius:16px}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(6,14,28,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px}
+.lightbox[hidden]{display:none}
+.lightbox img{max-width:min(1400px,96vw);max-height:82vh;width:auto;height:auto;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.lightbox figcaption{color:#E6EDF7;font-weight:700;font-size:16px;text-align:center}
+.lb-btn{position:absolute;top:18px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.10);color:#fff;font-size:24px;cursor:pointer;display:grid;place-items:center}
+.lb-close{inset-inline-end:18px}
+.lb-prev{inset-inline-start:18px;top:50%}
+.lb-next{inset-inline-end:18px;top:50%}
+.lb-btn:hover{background:rgba(255,255,255,.22)}
+@media (max-width:960px){.show-row{grid-template-columns:1fr;gap:22px}.show-row.flip .show-txt{order:0}.gallery{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.gallery{grid-template-columns:1fr}.showcase{gap:40px}.lightbox{padding:14px}.lb-prev,.lb-next{top:auto;bottom:16px}}
 </style>
 </head>
 <body>
@@ -270,9 +301,10 @@ footer{padding:34px 0 42px;margin-top:52px}
   <nav class="main">
     <a href="#features" data-k="navFeatures">المزايا</a>
     <a href="#how" data-k="navHow">كيف يعمل</a>
+    <a href="#gallery" data-k="navGallery">الصور</a>
     <a href="#faq" data-k="navFaq">الأسئلة</a>
     <button class="lang-btn keep" id="langBtn" type="button">Français</button>
-    <a class="btn btn-gold btn-nav keep" href="https://github.com/elfardi14/far-jadawil/releases/download/v3.7.8/IstimalatZaman_3.7.8_x64-setup.exe">
+    <a class="btn btn-gold btn-nav keep" href="https://github.com/elfardi14/far-jadawil/releases/download/v3.8.0/IstimalatZaman_3.8.0_x64-setup.exe">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5"/><path d="M4 19h16"/></svg>
       <span data-k="download">حمّل التجربة</span></a>
   </nav>
@@ -285,46 +317,21 @@ footer{padding:34px 0 42px;margin-top:52px}
     <h1 data-k="h1">استعمالات زمن <span class="gold">متوازنة</span><br>بلا صداع</h1>
     <p class="lead" data-k="lead">FAR جداول الحصص كيولّد استعمالات الزمن للابتدائي والإعدادي والتأهيلي من بنية مؤسستك وقيودها، بتوزيع عادل لساعات الأساتذة وطباعة جاهزة على الورق.</p>
     <div class="hero-cta">
-      <a class="btn btn-gold" href="https://github.com/elfardi14/far-jadawil/releases/download/v3.7.8/IstimalatZaman_3.7.8_x64-setup.exe">
+      <a class="btn btn-gold" href="https://github.com/elfardi14/far-jadawil/releases/download/v3.8.0/IstimalatZaman_3.8.0_x64-setup.exe">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5"/><path d="M4 19h16"/></svg>
         <span data-k="ctaDownload">حمّل التجربة</span></a>
       <a class="btn btn-tonal" href="https://facebook.com/reel/4139615676348101/" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>
         <span data-k="ctaVideo">شاهد الفيديو</span></a>
     </div>
-    <p class="hero-note" data-k="heroNote">الإصدار 3.7.8 · التثبيت في دقائق · بلا بطاقة بنكية للتجربة</p>
+    <p class="hero-note" data-k="heroNote">الإصدار 3.8.0 · التثبيت في دقائق · بلا بطاقة بنكية للتجربة</p>
     <div class="trust">
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span data-k="trust1">بياناتك محلية ومشفرة</span></span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg><span data-k="trust2">العربية والفرنسية</span></span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m4.5 12.5 5 5 10-11"/></svg><span data-k="trust3">ابتدائي · إعدادي · تأهيلي</span></span>
     </div>
   </div>
-  <div class="app-window" aria-hidden="true">
-    <div class="app-bar"><i></i><i></i><i></i><b data-k="appTitle">لوحة القيادة</b><span class="ver">3.7.8</span></div>
-    <div class="app-body">
-      <div class="app-side"><span class="far">FAR</span>
-        <span class="on" data-k="side1">لوحة القيادة</span><span data-k="side2">استعمالات الزمن</span>
-        <span data-k="side3">الأساتذة</span><span data-k="side4">القاعات</span>
-        <span data-k="side5">القيود</span><span data-k="side6">الطباعة</span>
-      </div>
-      <div class="app-main">
-        <div class="app-stats">
-          <div><b>18</b><small data-k="stat1">قسم</small></div>
-          <div><b>42</b><small data-k="stat2">أستاذ</small></div>
-          <div><b>594</b><small data-k="stat3">ساعة أسبوعية</small></div>
-        </div>
-        <div class="tt">
-          <i class="h" data-k="d1">الاثنين</i><i class="h" data-k="d2">الثلاثاء</i><i class="h" data-k="d3">الأربعاء</i><i class="h" data-k="d4">الخميس</i><i class="h" data-k="d5">الجمعة</i><i class="h" data-k="d6">السبت</i>
-          <i data-k="sMath">رياضيات</i><i class="g" data-k="sFr">فرنسية</i><i data-k="sPc">فيزياء</i><i data-k="sAr">عربية</i><i class="g" data-k="sSvt">علوم</i><i class="e">—</i>
-          <i class="g" data-k="sFr2">فرنسية</i><i data-k="sMath2">رياضيات</i><i data-k="sAr2">عربية</i><i class="g" data-k="sSvt2">علوم</i><i data-k="sPc2">فيزياء</i><i data-k="sPe">رياضة</i>
-          <i data-k="sAr3">عربية</i><i data-k="sPc3">فيزياء</i><i class="g" data-k="sMath3">رياضيات</i><i class="e">—</i><i data-k="sFr3">فرنسية</i><i class="g" data-k="sSvt3">علوم</i>
-          <i data-k="sSvt4">علوم</i><i data-k="sAr4">عربية</i><i class="g" data-k="sFr4">فرنسية</i><i data-k="sMath4">رياضيات</i><i class="e">—</i><i data-k="sPc4">فيزياء</i>
-        </div>
-        <div class="app-foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.5 2.7 2.7L16 9.5"/></svg><span data-k="appFoot">تم التوليد بلا تعارض · التوزيع العادل مفعّل</span></div>
-      </div>
-    </div>
-  </div>
-</div></section>
+  <figure class="shot hero-shot reveal"><button type="button" class="shot-btn" data-full="assets/ar-02-dashboard-1168.webp" aria-label="لوحة القيادة — جاهزية التوليد والساعات حسب المادة"><picture><source type="image/webp" srcset="assets/ar-02-dashboard-640.webp 640w, assets/ar-02-dashboard-960.webp 960w, assets/ar-02-dashboard-1168.webp 1168w" sizes="(max-width:960px) 92vw, 560px"><img src="assets/ar-02-dashboard-960.jpg" width="1168" height="900" loading="eager" fetchpriority="high" alt="لوحة القيادة — جاهزية التوليد والساعات حسب المادة"></picture></button><figcaption data-k="cap_ar_02_dashboard">لوحة القيادة — جاهزية التوليد والساعات حسب المادة</figcaption></figure></div></section>
 
 <section class="block" id="features"><div class="wrap">
   <div class="sec-head reveal"><span class="kicker" data-k="featKick">المزايا</span>
@@ -350,9 +357,9 @@ footer{padding:34px 0 42px;margin-top:52px}
   <div class="sec-head center reveal"><span class="kicker" data-k="howKick">كيف يعمل</span>
     <h2 data-k="howTitle">ثلاث خطوات من البنية إلى الورق</h2></div>
   <div class="steps">
-    <div class="step reveal"><div class="num">1</div><h3 data-k="st1t">أدخل بنية مؤسستك</h3><p data-k="st1p">استوردها من ملفك الحالي أو أدخل الأقسام والأساتذة والقاعات يدويًا، وراجع كل شيء في معاينة قابلة للتعديل.</p></div>
-    <div class="step reveal"><div class="num">2</div><h3 data-k="st2t">اضبط القيود واحفظ</h3><p data-k="st2p">فترات عمل الأساتذة والقاعات، الحصص المزدوجة، التربية البدنية ساعة+ساعة، والتوزيع العادل لكل مادة.</p></div>
-    <div class="step reveal"><div class="num">3</div><h3 data-k="st3t">ولّد واطبع</h3><p data-k="st3p">جداول الأقسام والأساتذة في ثوانٍ، ثم الطباعة أو PDF بترويسة مؤسستك، قسمين في كل صفحة عمودية.</p></div>
+    <div class="step reveal"><div class="num">1</div><h3 data-k="st1t">أدخل بنية مؤسستك</h3><p data-k="st1p">استوردها من ملفك الحالي أو أدخل الأقسام والأساتذة والقاعات يدويًا، وراجع كل شيء في معاينة قابلة للتعديل.</p><figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-03-structure-1168.webp" aria-label="استيراد بنية المؤسسة — الشعب والأقسام"><picture><source type="image/webp" srcset="assets/ar-03-structure-640.webp 640w, assets/ar-03-structure-960.webp 960w, assets/ar-03-structure-1168.webp 1168w" sizes="(max-width:620px) 88vw, 360px"><img src="assets/ar-03-structure-960.jpg" width="1168" height="900" loading="lazy" alt="استيراد بنية المؤسسة — الشعب والأقسام"></picture></button><figcaption data-k="cap_ar_03_structure">استيراد بنية المؤسسة — الشعب والأقسام</figcaption></figure></div>
+    <div class="step reveal"><div class="num">2</div><h3 data-k="st2t">اضبط القيود واحفظ</h3><p data-k="st2p">فترات عمل الأساتذة والقاعات، الحصص المزدوجة، التربية البدنية ساعة+ساعة، والتوزيع العادل لكل مادة.</p><figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-07-constraints-teachers-1168.webp" aria-label="قيود الأساتذة — فترات العمل ودرجات القيود"><picture><source type="image/webp" srcset="assets/ar-07-constraints-teachers-640.webp 640w, assets/ar-07-constraints-teachers-960.webp 960w, assets/ar-07-constraints-teachers-1168.webp 1168w" sizes="(max-width:620px) 88vw, 360px"><img src="assets/ar-07-constraints-teachers-960.jpg" width="1168" height="900" loading="lazy" alt="قيود الأساتذة — فترات العمل ودرجات القيود"></picture></button><figcaption data-k="cap_ar_07_constraints_teachers">قيود الأساتذة — فترات العمل ودرجات القيود</figcaption></figure></div>
+    <div class="step reveal"><div class="num">3</div><h3 data-k="st3t">ولّد واطبع</h3><p data-k="st3p">جداول الأقسام والأساتذة في ثوانٍ، ثم الطباعة أو PDF بترويسة مؤسستك، قسمين في كل صفحة عمودية.</p><figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-10-generation-1168.webp" aria-label="التوليد والجداول — التحقق قبل التوليد"><picture><source type="image/webp" srcset="assets/ar-10-generation-640.webp 640w, assets/ar-10-generation-960.webp 960w, assets/ar-10-generation-1168.webp 1168w" sizes="(max-width:620px) 88vw, 360px"><img src="assets/ar-10-generation-960.jpg" width="1168" height="900" loading="lazy" alt="التوليد والجداول — التحقق قبل التوليد"></picture></button><figcaption data-k="cap_ar_10_generation">التوليد والجداول — التحقق قبل التوليد</figcaption></figure></div>
   </div>
 </div></section>
 
@@ -369,6 +376,33 @@ footer{padding:34px 0 42px;margin-top:52px}
     </div>
   </div>
 </div></section>
+
+<section class="block" id="showcase" style="padding-top:0"><div class="wrap">
+<div class="sec-head center reveal"><span class="kicker" data-k="showKick">من داخل التطبيق</span><h2 data-k="showTitle">لقطات حقيقية من الإصدار 3.8.0</h2><p data-k="showLead">بيانات تجريبية، والضغط على أي لقطة يكبّرها بجودتها الكاملة.</p></div>
+<div class="showcase">
+<div class="show-row"><div class="show-txt reveal"><span class="kicker" data-k="row1k">القاعات والقيود</span><h3 data-k="row1t">كل قاعة بفتراتها وموادها</h3><p data-k="row1p">القاعات العامة والمختبرات وقاعات الإعلاميات والرياضة، لكل واحدة فترات عمل ومواد ذات أولوية ومواد ثانوية، وكل قيد بدرجته: إجباري، مهم، تفضيل أو معطّل.</p></div><figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-06-rooms-1168.webp" aria-label="القاعات والقيود — عدد القاعات وأنواعها"><picture><source type="image/webp" srcset="assets/ar-06-rooms-640.webp 640w, assets/ar-06-rooms-960.webp 960w, assets/ar-06-rooms-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:1024px) 46vw, 560px"><img src="assets/ar-06-rooms-960.jpg" width="1168" height="900" loading="lazy" alt="القاعات والقيود — عدد القاعات وأنواعها"></picture></button><figcaption data-k="cap_ar_06_rooms">القاعات والقيود — عدد القاعات وأنواعها</figcaption></figure></div>
+<div class="show-row flip"><div class="show-txt reveal"><span class="kicker" data-k="row2k">الإحصائيات</span><h3 data-k="row2t">جودة الجدول بالأرقام والرسوم</h3><p data-k="row2p">نسبة الحصص الموضوعة، الساعات كل يوم، وتوزيع الساعات حسب المادة، في رسوم واضحة تطبع مع القيود والإحصائيات.</p></div><figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-12-statistics-1168.webp" aria-label="الإحصائيات — جودة الجدول والساعات كل يوم"><picture><source type="image/webp" srcset="assets/ar-12-statistics-640.webp 640w, assets/ar-12-statistics-960.webp 960w, assets/ar-12-statistics-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:1024px) 46vw, 560px"><img src="assets/ar-12-statistics-960.jpg" width="1168" height="900" loading="lazy" alt="الإحصائيات — جودة الجدول والساعات كل يوم"></picture></button><figcaption data-k="cap_ar_12_statistics">الإحصائيات — جودة الجدول والساعات كل يوم</figcaption></figure></div>
+<div class="show-row"><div class="show-txt reveal"><span class="kicker" data-k="row3k">الامتحانات</span><h3 data-k="row3t">حراسة الامتحانات والاستدعاءات</h3><p data-k="row3p">إعداد دورات الامتحانات وجدولة الحراسة والاستدعاءات، من نفس بنية المؤسسة وأساتذتها، بلا إعادة إدخال.</p></div><figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-13-exams-1168.webp" aria-label="حراسة الامتحانات — الإعداد والجدولة"><picture><source type="image/webp" srcset="assets/ar-13-exams-640.webp 640w, assets/ar-13-exams-960.webp 960w, assets/ar-13-exams-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:1024px) 46vw, 560px"><img src="assets/ar-13-exams-960.jpg" width="1168" height="900" loading="lazy" alt="حراسة الامتحانات — الإعداد والجدولة"></picture></button><figcaption data-k="cap_ar_13_exams">حراسة الامتحانات — الإعداد والجدولة</figcaption></figure></div>
+<div class="show-row flip"><div class="show-txt reveal"><span class="kicker" data-k="row4k">الطباعة</span><h3 data-k="row4t">معاينة صفحة بصفحة وطباعة جاهزة</h3><p data-k="row4p">تصفح المعاينة صفحة كاملة في كل تمريرة، مع رقم الصفحة وأزرار التنقل، وجدولان في كل صفحة عمودية بترويسة مؤسستك.</p></div><figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-14-print-preview-1168.webp" aria-label="معاينة الطباعة — صفحة بصفحة، جدولان في الصفحة"><picture><source type="image/webp" srcset="assets/ar-14-print-preview-640.webp 640w, assets/ar-14-print-preview-960.webp 960w, assets/ar-14-print-preview-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:1024px) 46vw, 560px"><img src="assets/ar-14-print-preview-960.jpg" width="1168" height="900" loading="lazy" alt="معاينة الطباعة — صفحة بصفحة، جدولان في الصفحة"></picture></button><figcaption data-k="cap_ar_14_print_preview">معاينة الطباعة — صفحة بصفحة، جدولان في الصفحة</figcaption></figure></div>
+</div></div></section>
+
+<section class="block" id="gallery" style="padding-top:0"><div class="wrap">
+<div class="sec-head center reveal"><span class="kicker" data-k="galKick">المعرض</span><h2 data-k="galTitle">جولة في مختلف أركان FAR</h2><p data-k="galLead">من لوحة القيادة إلى الطباعة، بالعربية والفرنسية، وفي الوضع الفاتح والداكن.</p></div>
+<div class="gallery">
+<figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-02-dashboard-1168.webp" aria-label="لوحة القيادة — جاهزية التوليد والساعات حسب المادة"><picture><source type="image/webp" srcset="assets/ar-02-dashboard-640.webp 640w, assets/ar-02-dashboard-960.webp 960w, assets/ar-02-dashboard-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:960px) 46vw, 370px"><img src="assets/ar-02-dashboard-960.jpg" width="1168" height="900" loading="lazy" alt="لوحة القيادة — جاهزية التوليد والساعات حسب المادة"></picture></button><figcaption data-k="cap_ar_02_dashboard">لوحة القيادة — جاهزية التوليد والساعات حسب المادة</figcaption></figure>
+<figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-03-structure-1168.webp" aria-label="استيراد بنية المؤسسة — الشعب والأقسام"><picture><source type="image/webp" srcset="assets/ar-03-structure-640.webp 640w, assets/ar-03-structure-960.webp 960w, assets/ar-03-structure-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:960px) 46vw, 370px"><img src="assets/ar-03-structure-960.jpg" width="1168" height="900" loading="lazy" alt="استيراد بنية المؤسسة — الشعب والأقسام"></picture></button><figcaption data-k="cap_ar_03_structure">استيراد بنية المؤسسة — الشعب والأقسام</figcaption></figure>
+<figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-04-teachers-1168.webp" aria-label="الأساتذة — الإسناد والساعات الأسبوعية"><picture><source type="image/webp" srcset="assets/ar-04-teachers-640.webp 640w, assets/ar-04-teachers-960.webp 960w, assets/ar-04-teachers-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:960px) 46vw, 370px"><img src="assets/ar-04-teachers-960.jpg" width="1168" height="900" loading="lazy" alt="الأساتذة — الإسناد والساعات الأسبوعية"></picture></button><figcaption data-k="cap_ar_04_teachers">الأساتذة — الإسناد والساعات الأسبوعية</figcaption></figure>
+<figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-06-rooms-1168.webp" aria-label="القاعات والقيود — عدد القاعات وأنواعها"><picture><source type="image/webp" srcset="assets/ar-06-rooms-640.webp 640w, assets/ar-06-rooms-960.webp 960w, assets/ar-06-rooms-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:960px) 46vw, 370px"><img src="assets/ar-06-rooms-960.jpg" width="1168" height="900" loading="lazy" alt="القاعات والقيود — عدد القاعات وأنواعها"></picture></button><figcaption data-k="cap_ar_06_rooms">القاعات والقيود — عدد القاعات وأنواعها</figcaption></figure>
+<figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-07-constraints-teachers-1168.webp" aria-label="قيود الأساتذة — فترات العمل ودرجات القيود"><picture><source type="image/webp" srcset="assets/ar-07-constraints-teachers-640.webp 640w, assets/ar-07-constraints-teachers-960.webp 960w, assets/ar-07-constraints-teachers-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:960px) 46vw, 370px"><img src="assets/ar-07-constraints-teachers-960.jpg" width="1168" height="900" loading="lazy" alt="قيود الأساتذة — فترات العمل ودرجات القيود"></picture></button><figcaption data-k="cap_ar_07_constraints_teachers">قيود الأساتذة — فترات العمل ودرجات القيود</figcaption></figure>
+<figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-10-generation-1168.webp" aria-label="التوليد والجداول — التحقق قبل التوليد"><picture><source type="image/webp" srcset="assets/ar-10-generation-640.webp 640w, assets/ar-10-generation-960.webp 960w, assets/ar-10-generation-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:960px) 46vw, 370px"><img src="assets/ar-10-generation-960.jpg" width="1168" height="900" loading="lazy" alt="التوليد والجداول — التحقق قبل التوليد"></picture></button><figcaption data-k="cap_ar_10_generation">التوليد والجداول — التحقق قبل التوليد</figcaption></figure>
+<figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-10b-timetable-1168.webp" aria-label="جدول حصص قسم بعد التوليد"><picture><source type="image/webp" srcset="assets/ar-10b-timetable-640.webp 640w, assets/ar-10b-timetable-960.webp 960w, assets/ar-10b-timetable-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:960px) 46vw, 370px"><img src="assets/ar-10b-timetable-960.jpg" width="1168" height="900" loading="lazy" alt="جدول حصص قسم بعد التوليد"></picture></button><figcaption data-k="cap_ar_10b_timetable">جدول حصص قسم بعد التوليد</figcaption></figure>
+<figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-11-rooms-by-day-1168.webp" aria-label="جداول حصص القاعات حسب اليوم"><picture><source type="image/webp" srcset="assets/ar-11-rooms-by-day-640.webp 640w, assets/ar-11-rooms-by-day-960.webp 960w, assets/ar-11-rooms-by-day-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:960px) 46vw, 370px"><img src="assets/ar-11-rooms-by-day-960.jpg" width="1168" height="900" loading="lazy" alt="جداول حصص القاعات حسب اليوم"></picture></button><figcaption data-k="cap_ar_11_rooms_by_day">جداول حصص القاعات حسب اليوم</figcaption></figure>
+<figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-12-statistics-1168.webp" aria-label="الإحصائيات — جودة الجدول والساعات كل يوم"><picture><source type="image/webp" srcset="assets/ar-12-statistics-640.webp 640w, assets/ar-12-statistics-960.webp 960w, assets/ar-12-statistics-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:960px) 46vw, 370px"><img src="assets/ar-12-statistics-960.jpg" width="1168" height="900" loading="lazy" alt="الإحصائيات — جودة الجدول والساعات كل يوم"></picture></button><figcaption data-k="cap_ar_12_statistics">الإحصائيات — جودة الجدول والساعات كل يوم</figcaption></figure>
+<figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-13-exams-1168.webp" aria-label="حراسة الامتحانات — الإعداد والجدولة"><picture><source type="image/webp" srcset="assets/ar-13-exams-640.webp 640w, assets/ar-13-exams-960.webp 960w, assets/ar-13-exams-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:960px) 46vw, 370px"><img src="assets/ar-13-exams-960.jpg" width="1168" height="900" loading="lazy" alt="حراسة الامتحانات — الإعداد والجدولة"></picture></button><figcaption data-k="cap_ar_13_exams">حراسة الامتحانات — الإعداد والجدولة</figcaption></figure>
+<figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-14-print-preview-1168.webp" aria-label="معاينة الطباعة — صفحة بصفحة، جدولان في الصفحة"><picture><source type="image/webp" srcset="assets/ar-14-print-preview-640.webp 640w, assets/ar-14-print-preview-960.webp 960w, assets/ar-14-print-preview-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:960px) 46vw, 370px"><img src="assets/ar-14-print-preview-960.jpg" width="1168" height="900" loading="lazy" alt="معاينة الطباعة — صفحة بصفحة، جدولان في الصفحة"></picture></button><figcaption data-k="cap_ar_14_print_preview">معاينة الطباعة — صفحة بصفحة، جدولان في الصفحة</figcaption></figure>
+<figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/ar-dark-02-dashboard-1168.webp" aria-label="الوضع الداكن — لوحة القيادة"><picture><source type="image/webp" srcset="assets/ar-dark-02-dashboard-640.webp 640w, assets/ar-dark-02-dashboard-960.webp 960w, assets/ar-dark-02-dashboard-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:960px) 46vw, 370px"><img src="assets/ar-dark-02-dashboard-960.jpg" width="1168" height="900" loading="lazy" alt="الوضع الداكن — لوحة القيادة"></picture></button><figcaption data-k="cap_ar_dark_02_dashboard">الوضع الداكن — لوحة القيادة</figcaption></figure>
+<figure class="shot  reveal"><button type="button" class="shot-btn" data-full="assets/fr-02-dashboard-1168.webp" aria-label="الواجهة الفرنسية — لوحة القيادة"><picture><source type="image/webp" srcset="assets/fr-02-dashboard-640.webp 640w, assets/fr-02-dashboard-960.webp 960w, assets/fr-02-dashboard-1168.webp 1168w" sizes="(max-width:620px) 92vw, (max-width:960px) 46vw, 370px"><img src="assets/fr-02-dashboard-960.jpg" width="1168" height="900" loading="lazy" alt="الواجهة الفرنسية — لوحة القيادة"></picture></button><figcaption data-k="cap_fr_02_dashboard">الواجهة الفرنسية — لوحة القيادة</figcaption></figure>
+</div></div></section>
 
 <section class="block" style="padding-top:0"><div class="wrap">
   <a class="video-card reveal" href="https://facebook.com/reel/4139615676348101/" target="_blank" rel="noopener">
@@ -395,11 +429,17 @@ footer{padding:34px 0 42px;margin-top:52px}
   <div class="final reveal">
     <h2 data-k="finTitle">جرّب FAR على بنية مؤسستك الحقيقية</h2>
     <p data-k="finLead">سبعة أيام كاملة بالمزايا كلها: استورد، اضبط القيود، ولّد الجداول واطبعها، ثم قرر على بينة.</p>
-    <a class="btn btn-gold" href="https://github.com/elfardi14/far-jadawil/releases/download/v3.7.8/IstimalatZaman_3.7.8_x64-setup.exe">
+    <a class="btn btn-gold" href="https://github.com/elfardi14/far-jadawil/releases/download/v3.8.0/IstimalatZaman_3.8.0_x64-setup.exe">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5"/><path d="M4 19h16"/></svg>
-      <span data-k="finBtn">حمّل التجربة — الإصدار 3.7.8</span></a>
+      <span data-k="finBtn">حمّل التجربة — الإصدار 3.8.0</span></a>
   </div>
 </div></section>
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot">
+  <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="×">×</button>
+  <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="‹">‹</button>
+  <figure style="margin:0;text-align:center"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="›">›</button>
+</div>
 </main>
 
 <footer><div class="wrap foot-in">
@@ -410,7 +450,7 @@ footer{padding:34px 0 42px;margin-top:52px}
     <a href="#features" data-k="navFeatures2">المزايا</a>
     <a href="#how" data-k="navHow2">كيف يعمل</a>
     <a href="https://facebook.com/reel/4139615676348101/" target="_blank" rel="noopener" data-k="footVideo">فيديو كيفية الاستعمال</a>
-    <a href="https://github.com/elfardi14/far-jadawil/releases/download/v3.7.8/IstimalatZaman_3.7.8_x64-setup.exe" data-k="download2">تحميل التجربة</a>
+    <a href="https://github.com/elfardi14/far-jadawil/releases/download/v3.8.0/IstimalatZaman_3.8.0_x64-setup.exe" data-k="download2">تحميل التجربة</a>
   </div>
 </div></footer>
 <script>
@@ -422,7 +462,7 @@ chip:"Essai gratuit 7 jours · Windows",
 h1:"Des emplois du temps <span class=\"gold\">équilibrés</span>,<br>sans casse-tête",
 lead:"FAR Emploi du temps génère les emplois du temps du primaire, du collège et du lycée à partir de la structure et des contraintes de votre établissement, avec une répartition équitable des heures et une impression prête sur papier.",
 ctaDownload:"Télécharger l'essai",ctaVideo:"Voir la vidéo",
-heroNote:"Version 3.7.8 · Installation en quelques minutes · Aucune carte bancaire pour l'essai",
+heroNote:"Version 3.8.0 · Installation en quelques minutes · Aucune carte bancaire pour l'essai",
 trust1:"Vos données restent locales et chiffrées",trust2:"Arabe et français",trust3:"Primaire · Collège · Lycée",
 appTitle:"Tableau de bord",side1:"Tableau de bord",side2:"Emplois du temps",side3:"Enseignants",side4:"Salles",side5:"Contraintes",side6:"Impression",
 stat1:"classes",stat2:"enseignants",stat3:"heures / semaine",
@@ -457,9 +497,10 @@ q4:"Puis-je importer depuis mes fichiers actuels ?",a4:"Oui, import de la struct
 q5:"Dans quelle langue fonctionne l'application ?",a5:"En arabe et en français. Vous choisissez la langue à la connexion et pouvez la changer à tout moment dans les paramètres.",
 finTitle:"Essayez FAR sur la vraie structure de votre établissement",
 finLead:"Sept jours complets avec toutes les fonctionnalités : importez, réglez les contraintes, générez et imprimez, puis décidez en connaissance de cause.",
-finBtn:"Télécharger l'essai — version 3.7.8",
+finBtn:"Télécharger l'essai — version 3.8.0",
 brand2:"Emploi du temps",footNote:"Application indépendante de gestion des emplois du temps",
-navFeatures2:"Fonctionnalités",navHow2:"Comment ça marche",footVideo:"Vidéo d'utilisation",download2:"Télécharger l'essai"
+navFeatures2:"Fonctionnalités",navHow2:"Comment ça marche",footVideo:"Vidéo d'utilisation",download2:"Télécharger l'essai",
+navGallery:"Captures",showKick:"Dans l’application",showTitle:"Captures réelles de la version 3.8.0",showLead:"Données de démonstration ; cliquez sur une capture pour l’agrandir en pleine qualité.",row1k:"Salles et contraintes",row1t:"Chaque salle, ses périodes et ses matières",row1p:"Salles générales, laboratoires, salles informatiques et sport : périodes de travail, matières prioritaires et secondaires, et chaque contrainte avec son niveau : obligatoire, importante, préférence ou désactivée.",row2k:"Statistiques",row2t:"La qualité de l’emploi en chiffres et graphiques",row2p:"Part des séances placées, heures par jour et répartition par matière, en graphiques clairs imprimables avec les contraintes et les statistiques.",row3k:"Examens",row3t:"Surveillance des examens et convocations",row3p:"Préparation des sessions d’examens, planning de surveillance et convocations, depuis la même structure et les mêmes enseignants, sans ressaisie.",row4k:"Impression",row4t:"Aperçu page par page, impression prête",row4p:"Parcourez l’aperçu une page entière à chaque défilement, avec numéro de page et boutons de navigation, et deux emplois par page portrait avec votre en-tête.",galKick:"Galerie",galTitle:"Visite des différents recoins de FAR",galLead:"Du tableau de bord à l’impression, en arabe et en français, en mode clair et sombre.",cap_ar_02_dashboard:"Tableau de bord — préparation et heures par matière",cap_ar_03_structure:"Import de la structure — filières et classes",cap_ar_04_teachers:"Enseignants — affectations et heures hebdomadaires",cap_ar_06_rooms:"Salles et contraintes — nombre et types de salles",cap_ar_07_constraints_teachers:"Contraintes des enseignants — périodes et niveaux",cap_ar_10_generation:"Génération — vérification avant génération",cap_ar_10b_timetable:"Emploi du temps d’une classe après génération",cap_ar_11_rooms_by_day:"Emplois des salles par jour",cap_ar_12_statistics:"Statistiques — qualité et heures par jour",cap_ar_13_exams:"Surveillance des examens — préparation et planning",cap_ar_14_print_preview:"Aperçu d’impression — page par page, deux emplois par page",cap_ar_dark_02_dashboard:"Mode sombre — tableau de bord",cap_fr_02_dashboard:"Interface française — tableau de bord"
 };
 var AR={},lang="ar";
 document.querySelectorAll("[data-k]").forEach(function(el){AR[el.getAttribute("data-k")]=el.innerHTML;});
@@ -497,6 +538,22 @@ if("IntersectionObserver" in window&&!window.matchMedia("(prefers-reduced-motion
 }else{
   revealEls.forEach(function(el){el.classList.add("in");});
 }
+
+// Screenshot lightbox + alt sync
+function syncAlts(){document.querySelectorAll(".shot").forEach(function(f){var img=f.querySelector("img"),cap=f.querySelector("figcaption");if(img&&cap){img.alt=cap.textContent;f.querySelector(".shot-btn").setAttribute("aria-label",cap.textContent);}});}
+syncAlts();
+var lb=document.getElementById("lightbox"),lbImg=document.getElementById("lbImg"),lbCap=document.getElementById("lbCap");
+var shotBtns=Array.prototype.slice.call(document.querySelectorAll(".shot-btn")),lbIdx=0,lbReturn=null;
+function lbShow(i){lbIdx=(i+shotBtns.length)%shotBtns.length;var b=shotBtns[lbIdx];lbImg.src=b.getAttribute("data-full");var cap=b.closest(".shot").querySelector("figcaption");lbCap.textContent=cap?cap.textContent:"";lbImg.alt=lbCap.textContent;}
+function lbOpen(i,btn){lbReturn=btn;lb.hidden=false;document.body.style.overflow="hidden";lbShow(i);document.getElementById("lbClose").focus();}
+function lbCloseFn(){lb.hidden=true;lbImg.removeAttribute("src");document.body.style.overflow="";if(lbReturn)lbReturn.focus();}
+shotBtns.forEach(function(b,i){b.addEventListener("click",function(){lbOpen(i,b);});});
+document.getElementById("lbClose").addEventListener("click",lbCloseFn);
+document.getElementById("lbPrev").addEventListener("click",function(){lbShow(lbIdx-1);});
+document.getElementById("lbNext").addEventListener("click",function(){lbShow(lbIdx+1);});
+lb.addEventListener("click",function(e){if(e.target===lb)lbCloseFn();});
+document.addEventListener("keydown",function(e){if(lb.hidden)return;if(e.key==="Escape")lbCloseFn();else if(e.key==="ArrowLeft")lbShow(lbIdx+(document.documentElement.dir==="rtl"?1:-1));else if(e.key==="ArrowRight")lbShow(lbIdx+(document.documentElement.dir==="rtl"?-1:1));});
+var _setLang=setLang;setLang=function(l){_setLang(l);syncAlts();if(!lb.hidden)lbShow(lbIdx);};
 })();
 </script>
 </body>
