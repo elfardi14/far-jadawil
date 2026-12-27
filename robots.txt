@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elfardi14.github.io/far-jadawil/sitemap.xml
