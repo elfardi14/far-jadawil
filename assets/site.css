@@ -103,3 +103,23 @@ body{background:var(--md-sys-color-surface);color:var(--md-sys-color-on-surface)
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--md-sys-color-secondary);outline-offset:3px;border-radius:var(--md-sys-shape-corner-small)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .window-top{color:var(--md-sys-color-on-surface-variant)}
+/* Contrast + spacing fixes after phone review */
+.footer{background:var(--md-sys-color-inverse-surface);color:var(--md-sys-color-inverse-on-surface)}
+.footer p,.footer-bottom{color:#B9CBE2}
+.footer nav a{color:var(--md-sys-color-inverse-on-surface)}
+.footer-bottom{border-block-start-color:#2A4A73}
+.dark .privacy-point{background:#12325A;border-color:#2E5079;color:var(--md-sys-color-inverse-on-surface)}
+.dark .privacy-point h3{color:#FFFFFF}
+.dark .privacy-point p{color:#C6D5E7}
+.dark .privacy-point .feature-symbol{background:#26496F;color:var(--md-sys-color-tertiary-container)}
+.section{padding-block:clamp(3.2rem,7vw,6rem)}
+.section-heading{margin-block-end:clamp(1.8rem,4vw,3rem)}
+.features,.steps,.gallery,.privacy-points{gap:1.1rem}
+.feature,.step,.privacy-point{padding:1.5rem}
+@media(max-width:880px){
+  .section{padding-block:2.8rem}
+  .privacy-points{gap:.9rem}
+  .feature,.step,.privacy-point{padding:1.25rem}
+  .footer{padding-block:2.2rem}
+  .hero-info{gap:.7rem}
+}
