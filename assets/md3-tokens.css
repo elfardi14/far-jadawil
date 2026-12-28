@@ -1,130 +1,226 @@
-/* Generated FAR Royal fixed Material 3 role scheme. Run design/generate-md3-tokens.py. */
-:root {
-  --md-sys-color-primary: #0E3566;
-  --md-sys-color-on-primary: #FFFFFF;
-  --md-sys-color-primary-container: #DAE1E9;
-  --md-sys-color-on-primary-container: #0A2140;
-  --md-sys-color-secondary: #485D75;
-  --md-sys-color-on-secondary: #FFFFFF;
-  --md-sys-color-secondary-container: #DEE2E7;
-  --md-sys-color-on-secondary-container: #06172F;
-  --md-sys-color-tertiary: #C9A227;
-  --md-sys-color-on-tertiary: #0A2140;
-  --md-sys-color-tertiary-container: #ECDEBA;
-  --md-sys-color-on-tertiary-container: #120C01;
-  --md-sys-color-surface: #F7F9FC;
-  --md-sys-color-surface-dim: #D4DAE2;
-  --md-sys-color-surface-bright: #F7F9FC;
-  --md-sys-color-surface-container-lowest: #FFFFFF;
-  --md-sys-color-surface-container-low: #F1F4F8;
-  --md-sys-color-surface-container: #E9EDF4;
-  --md-sys-color-surface-container-high: #E1E7EF;
-  --md-sys-color-surface-container-highest: #DAE1EA;
-  --md-sys-color-on-surface: #061730;
-  --md-sys-color-on-surface-variant: #35475D;
-  --md-sys-color-outline: #637388;
-  --md-sys-color-outline-variant: #C5CCD6;
-  --md-sys-color-inverse-surface: #0A2140;
-  --md-sys-color-inverse-on-surface: #F2F4F7;
-  --md-sys-color-inverse-on-surface-variant: #D0D8E3;
-  --md-sys-color-inverse-surface-container: #0C2B54;
-  --md-sys-color-inverse-surface-container-high: #1E375A;
-  --md-sys-color-inverse-surface-container-highest: #284368;
-  --md-sys-color-inverse-outline: #5B7293;
-  --md-sys-color-inverse-primary: #B7C3D4;
-  --md-sys-color-inverse-tertiary: #E0CA91;
-  --md-sys-color-error: #BA1A1A;
-  --md-sys-color-on-error: #FFFFFF;
-  --md-sys-color-error-container: #FFDAD6;
-  --md-sys-color-on-error-container: #410002;
-  --md-sys-color-shadow: #000000;
-  --md-sys-color-scrim: #000000;
-  --md-sys-color-background: #F7F9FC;
-  --md-sys-color-on-background: #061730;
-  --md-sys-color-surface-tint: #0E3566;
-  --md-sys-color-primary-fixed: #DAE1E9;
-  --md-sys-color-primary-fixed-dim: #AFBDCF;
-  --md-sys-color-on-primary-fixed: #0A2140;
-  --md-sys-color-on-primary-fixed-variant: #0E3566;
-  --md-sys-color-secondary-fixed: #DEE2E7;
-  --md-sys-color-secondary-fixed-dim: #BFC7D0;
-  --md-sys-color-on-secondary-fixed: #0A2140;
-  --md-sys-color-on-secondary-fixed-variant: #485D75;
-  --md-sys-color-tertiary-fixed: #ECDEBA;
-  --md-sys-color-tertiary-fixed-dim: #DFC98D;
-  --md-sys-color-on-tertiary-fixed: #120C01;
-  --md-sys-color-on-tertiary-fixed-variant: #483807;
-  /* M3 Expressive shape roles */
-  --md-sys-shape-corner-none: 0;
-  --md-sys-shape-corner-extra-small: 4px;
-  --md-sys-shape-corner-small: 8px;
-  --md-sys-shape-corner-medium: 12px;
-  --md-sys-shape-corner-large: 16px;
-  --md-sys-shape-corner-large-increased: 20px;
-  --md-sys-shape-corner-extra-large: 28px;
-  --md-sys-shape-corner-extra-large-increased: 32px;
-  --md-sys-shape-corner-extra-extra-large: 48px;
-  --md-sys-shape-corner-full: 9999px;
-  /* M3 reference type scale, rem-based with expressive high-emphasis variants */
-  --md-sys-typescale-display-large-size: 3.5625rem;
-  --md-sys-typescale-display-large-line-height: 4rem;
-  --md-sys-typescale-display-medium-size: 2.8125rem;
-  --md-sys-typescale-display-medium-line-height: 3.25rem;
-  --md-sys-typescale-display-small-size: 2.25rem;
-  --md-sys-typescale-display-small-line-height: 2.75rem;
-  --md-sys-typescale-headline-large-size: 2rem;
-  --md-sys-typescale-headline-large-line-height: 2.5rem;
-  --md-sys-typescale-headline-medium-size: 1.75rem;
-  --md-sys-typescale-headline-medium-line-height: 2.25rem;
-  --md-sys-typescale-headline-small-size: 1.5rem;
-  --md-sys-typescale-headline-small-line-height: 2rem;
-  --md-sys-typescale-title-large-size: 1.375rem;
-  --md-sys-typescale-title-large-line-height: 1.75rem;
-  --md-sys-typescale-title-medium-size: 1rem;
-  --md-sys-typescale-title-medium-line-height: 1.5rem;
-  --md-sys-typescale-title-small-size: .875rem;
-  --md-sys-typescale-title-small-line-height: 1.25rem;
-  --md-sys-typescale-body-large-size: 1rem;
-  --md-sys-typescale-body-large-line-height: 1.625rem;
-  --md-sys-typescale-body-medium-size: .875rem;
-  --md-sys-typescale-body-medium-line-height: 1.375rem;
-  --md-sys-typescale-body-small-size: .75rem;
-  --md-sys-typescale-body-small-line-height: 1rem;
-  --md-sys-typescale-label-large-size: .875rem;
-  --md-sys-typescale-label-large-line-height: 1.25rem;
-  --md-sys-typescale-label-medium-size: .75rem;
-  --md-sys-typescale-label-medium-line-height: 1rem;
-  --md-sys-typescale-label-small-size: .6875rem;
-  --md-sys-typescale-label-small-line-height: 1rem;
-  --md-sys-typescale-emphasized-weight: 800;
-  --md-sys-typescale-title-weight: 700;
-  --md-sys-typescale-body-weight: 400;
-  --md-sys-typescale-label-weight: 700;
-  /* State layers and expressive motion */
-  --md-sys-state-hover-opacity: .08;
-  --md-sys-state-focus-opacity: .10;
-  --md-sys-state-pressed-opacity: .12;
-  --md-sys-motion-easing-standard: cubic-bezier(.2,0,0,1);
-  --md-sys-motion-easing-emphasized: cubic-bezier(.2,0,0,1);
-  --md-sys-motion-easing-emphasized-decelerate: cubic-bezier(.05,.7,.1,1);
-  --md-sys-motion-easing-emphasized-accelerate: cubic-bezier(.3,0,.8,.15);
-  --md-sys-motion-easing-spring: cubic-bezier(.34,1.4,.4,1);
-  --md-sys-motion-duration-short: 140ms;
-  --md-sys-motion-duration-medium: 260ms;
-  --md-sys-motion-duration-long: 420ms;
-  /* 8dp rhythm, with a 4dp half-step */
-  --md-sys-space-1: .25rem;
-  --md-sys-space-2: .5rem;
-  --md-sys-space-3: .75rem;
-  --md-sys-space-4: 1rem;
-  --md-sys-space-5: 1.25rem;
-  --md-sys-space-6: 1.5rem;
-  --md-sys-space-8: 2rem;
-  --md-sys-space-10: 2.5rem;
-  --md-sys-space-12: 3rem;
-  --md-sys-space-16: 4rem;
-  --md-section-padding: clamp(3.2rem, 7vw, 6rem);
-  --md-card-padding: 1.5rem;
-  --md-grid-gap: 1.125rem;
-  --md-content-width: 1240px;
+/* FAR جداول الحصص — Material Design 3 Expressive design tokens (v4)
+   Seed colours taken from the app itself: ink navy #102A43 + timetable gold #C98F00,
+   on warm paper #F7F2E7 (direction v3 «الجدول الورقي»).
+   ONE accent — gold — mapped consistently onto MD3 roles:
+     primary   = deep gold #7A5800  (text, links, focus, small accents; AA on paper)
+     tertiary  = bright gold #C98F00 (filled CTA, FAB, expressive shapes, large marks)
+   Ink navy is the neutral/secondary family; paper tones are the surface family.
+   Flat tonal fills only in v4. */
+:root{
+  /* ---- MD3 colour roles: primary (deep gold) ---- */
+  --md-sys-color-primary:#7A5800;
+  --md-sys-color-on-primary:#FFFFFF;
+  --md-sys-color-primary-container:#F6E3B4;
+  --md-sys-color-on-primary-container:#3D2C00;
+  --md-sys-color-primary-fixed:#F6E3B4;
+  --md-sys-color-primary-fixed-dim:#EBCB7A;
+  --md-sys-color-on-primary-fixed:#2A1E00;
+  --md-sys-color-on-primary-fixed-variant:#5C4300;
+  /* ---- secondary (ink navy) ---- */
+  --md-sys-color-secondary:#2E4A63;
+  --md-sys-color-on-secondary:#FFFFFF;
+  --md-sys-color-secondary-container:#D6E0EA;
+  --md-sys-color-on-secondary-container:#102A43;
+  --md-sys-color-secondary-fixed:#D6E0EA;
+  --md-sys-color-secondary-fixed-dim:#B9C6D2;
+  --md-sys-color-on-secondary-fixed:#0C2238;
+  --md-sys-color-on-secondary-fixed-variant:#2E4A63;
+  /* ---- tertiary (bright timetable gold, the single accent at full strength) ---- */
+  --md-sys-color-tertiary:#C98F00;
+  --md-sys-color-on-tertiary:#1A1200;
+  --md-sys-color-tertiary-container:#F9E7BC;
+  --md-sys-color-on-tertiary-container:#4A3400;
+  --md-sys-color-tertiary-fixed:#F9E7BC;
+  --md-sys-color-tertiary-fixed-dim:#EFD28A;
+  --md-sys-color-on-tertiary-fixed:#2A1E00;
+  --md-sys-color-on-tertiary-fixed-variant:#6B4E00;
+  /* ---- error (MD3 reference) ---- */
+  --md-sys-color-error:#BA1A1A;
+  --md-sys-color-on-error:#FFFFFF;
+  --md-sys-color-error-container:#FFDAD6;
+  --md-sys-color-on-error-container:#410002;
+  /* ---- surface family: warm paper tonal palette ---- */
+  --md-sys-color-surface:#F7F2E7;
+  --md-sys-color-surface-dim:#E3D9C4;
+  --md-sys-color-surface-bright:#FFFDF6;
+  --md-sys-color-surface-container-lowest:#FFFEF9;
+  --md-sys-color-surface-container-low:#F1EAD9;
+  --md-sys-color-surface-container:#EDE3CE;
+  --md-sys-color-surface-container-high:#E7DCC2;
+  --md-sys-color-surface-container-highest:#DFD2B4;
+  --md-sys-color-on-surface:#102A43;
+  --md-sys-color-on-surface-variant:#3D5468;
+  --md-sys-color-outline:#6E6250;
+  --md-sys-color-outline-variant:#D8CCB2;
+  --md-sys-color-surface-tint:#7A5800;
+  --md-sys-color-background:#F7F2E7;
+  --md-sys-color-on-background:#102A43;
+  --md-sys-color-shadow:#102A43;
+  --md-sys-color-scrim:#0C2238;
+  /* ---- inverse (dark ink sections) ---- */
+  --md-sys-color-inverse-surface:#0C2238;
+  --md-sys-color-inverse-on-surface:#F4EDDC;
+  --md-sys-color-inverse-on-surface-variant:#B9C6D2;
+  --md-sys-color-inverse-surface-container:#14304C;
+  --md-sys-color-inverse-surface-container-high:#1C3D5E;
+  --md-sys-color-inverse-surface-container-highest:#26496E;
+  --md-sys-color-inverse-outline:#5B7293;
+  --md-sys-color-inverse-outline-variant:#2A4A66;
+  --md-sys-color-inverse-primary:#EBCB7A;
+  --md-sys-color-inverse-tertiary:#C98F00;
+
+  /* ---- MD3 Expressive shape roles ---- */
+  --md-sys-shape-corner-none:0;
+  --md-sys-shape-corner-extra-small:4px;
+  --md-sys-shape-corner-small:8px;
+  --md-sys-shape-corner-medium:12px;
+  --md-sys-shape-corner-large:16px;
+  --md-sys-shape-corner-large-increased:20px;
+  --md-sys-shape-corner-extra-large:28px;
+  --md-sys-shape-corner-extra-large-increased:32px;
+  --md-sys-shape-corner-extra-extra-large:48px;
+  --md-sys-shape-corner-full:9999px;
+
+  /* ---- MD3 typescale (15 roles; display/headline = character font,
+         body/label = Noto Sans Arabic). Tracking is 0: letter-spacing
+         would break Arabic letter joining. ---- */
+  --md-sys-typescale-display-large-font:"FARDisplay","FARDisplayLatin",serif;
+  --md-sys-typescale-display-large-weight:700;
+  --md-sys-typescale-display-large-size:clamp(2.75rem,5.5vw,4.25rem);
+  --md-sys-typescale-display-large-line-height:1.25;
+  --md-sys-typescale-display-large-tracking:0;
+  --md-sys-typescale-display-medium-font:"FARDisplay","FARDisplayLatin",serif;
+  --md-sys-typescale-display-medium-weight:700;
+  --md-sys-typescale-display-medium-size:2.8125rem;
+  --md-sys-typescale-display-medium-line-height:1.25;
+  --md-sys-typescale-display-medium-tracking:0;
+  --md-sys-typescale-display-small-font:"FARDisplay","FARDisplayLatin",serif;
+  --md-sys-typescale-display-small-weight:700;
+  --md-sys-typescale-display-small-size:2.25rem;
+  --md-sys-typescale-display-small-line-height:1.3;
+  --md-sys-typescale-display-small-tracking:0;
+  --md-sys-typescale-headline-large-font:"FARDisplay","FARDisplayLatin",serif;
+  --md-sys-typescale-headline-large-weight:700;
+  --md-sys-typescale-headline-large-size:clamp(1.9rem,3.6vw,2.5rem);
+  --md-sys-typescale-headline-large-line-height:1.3;
+  --md-sys-typescale-headline-large-tracking:0;
+  --md-sys-typescale-headline-medium-font:"FARDisplay","FARDisplayLatin",serif;
+  --md-sys-typescale-headline-medium-weight:700;
+  --md-sys-typescale-headline-medium-size:1.75rem;
+  --md-sys-typescale-headline-medium-line-height:1.35;
+  --md-sys-typescale-headline-medium-tracking:0;
+  --md-sys-typescale-headline-small-font:"FARDisplay","FARDisplayLatin",serif;
+  --md-sys-typescale-headline-small-weight:700;
+  --md-sys-typescale-headline-small-size:1.5rem;
+  --md-sys-typescale-headline-small-line-height:1.4;
+  --md-sys-typescale-headline-small-tracking:0;
+  --md-sys-typescale-title-large-font:"FARBody","Segoe UI",Tahoma,sans-serif;
+  --md-sys-typescale-title-large-weight:700;
+  --md-sys-typescale-title-large-size:1.375rem;
+  --md-sys-typescale-title-large-line-height:1.45;
+  --md-sys-typescale-title-large-tracking:0;
+  --md-sys-typescale-title-medium-font:"FARBody","Segoe UI",Tahoma,sans-serif;
+  --md-sys-typescale-title-medium-weight:700;
+  --md-sys-typescale-title-medium-size:1.0625rem;
+  --md-sys-typescale-title-medium-line-height:1.5;
+  --md-sys-typescale-title-medium-tracking:0;
+  --md-sys-typescale-title-small-font:"FARBody","Segoe UI",Tahoma,sans-serif;
+  --md-sys-typescale-title-small-weight:700;
+  --md-sys-typescale-title-small-size:.9375rem;
+  --md-sys-typescale-title-small-line-height:1.5;
+  --md-sys-typescale-title-small-tracking:0;
+  --md-sys-typescale-body-large-font:"FARBody","Segoe UI",Tahoma,sans-serif;
+  --md-sys-typescale-body-large-weight:400;
+  --md-sys-typescale-body-large-size:1.0625rem;
+  --md-sys-typescale-body-large-line-height:1.75;
+  --md-sys-typescale-body-large-tracking:0;
+  --md-sys-typescale-body-medium-font:"FARBody","Segoe UI",Tahoma,sans-serif;
+  --md-sys-typescale-body-medium-weight:400;
+  --md-sys-typescale-body-medium-size:.9375rem;
+  --md-sys-typescale-body-medium-line-height:1.65;
+  --md-sys-typescale-body-medium-tracking:0;
+  --md-sys-typescale-body-small-font:"FARBody","Segoe UI",Tahoma,sans-serif;
+  --md-sys-typescale-body-small-weight:400;
+  --md-sys-typescale-body-small-size:.8125rem;
+  --md-sys-typescale-body-small-line-height:1.55;
+  --md-sys-typescale-body-small-tracking:0;
+  --md-sys-typescale-label-large-font:"FARBody","Segoe UI",Tahoma,sans-serif;
+  --md-sys-typescale-label-large-weight:700;
+  --md-sys-typescale-label-large-size:.9375rem;
+  --md-sys-typescale-label-large-line-height:1.4;
+  --md-sys-typescale-label-large-tracking:0;
+  --md-sys-typescale-label-medium-font:"FARBody","Segoe UI",Tahoma,sans-serif;
+  --md-sys-typescale-label-medium-weight:700;
+  --md-sys-typescale-label-medium-size:.8125rem;
+  --md-sys-typescale-label-medium-line-height:1.4;
+  --md-sys-typescale-label-medium-tracking:0;
+  --md-sys-typescale-label-small-font:"FARBody","Segoe UI",Tahoma,sans-serif;
+  --md-sys-typescale-label-small-weight:700;
+  --md-sys-typescale-label-small-size:.75rem;
+  --md-sys-typescale-label-small-line-height:1.4;
+  --md-sys-typescale-label-small-tracking:0;
+  /* Expressive emphasized variants (higher weight) */
+  --md-sys-typescale-emphasized-display-weight:800;
+  --md-sys-typescale-emphasized-headline-weight:800;
+  --md-sys-typescale-emphasized-title-weight:800;
+  --md-sys-typescale-emphasized-body-weight:600;
+  --md-sys-typescale-emphasized-label-weight:800;
+
+  /* ---- MD3 elevation (tonal first; shadow tokens for raised components) ---- */
+  --md-sys-elevation-level0:none;
+  --md-sys-elevation-level1:0 1px 2px rgb(16 42 67/.14),0 1px 3px 1px rgb(16 42 67/.10);
+  --md-sys-elevation-level2:0 1px 2px rgb(16 42 67/.16),0 2px 6px 2px rgb(16 42 67/.12);
+  --md-sys-elevation-level3:0 4px 8px 3px rgb(16 42 67/.14),0 1px 3px rgb(16 42 67/.18);
+  --md-sys-elevation-level4:0 6px 10px 4px rgb(16 42 67/.14),0 2px 3px rgb(16 42 67/.20);
+  --md-sys-elevation-level5:0 8px 12px 6px rgb(16 42 67/.14),0 4px 4px rgb(16 42 67/.20);
+
+  /* ---- MD3 state layers ---- */
+  --md-sys-state-hover-opacity:.08;
+  --md-sys-state-focus-opacity:.10;
+  --md-sys-state-pressed-opacity:.12;
+  --md-sys-state-dragged-opacity:.16;
+  --md-sys-state-disabled-container-opacity:.12;
+  --md-sys-state-disabled-content-opacity:.38;
+
+  /* ---- MD3 motion: easing + duration tokens ---- */
+  --md-sys-motion-easing-standard:cubic-bezier(.2,0,0,1);
+  --md-sys-motion-easing-standard-decelerate:cubic-bezier(0,0,0,1);
+  --md-sys-motion-easing-standard-accelerate:cubic-bezier(.3,0,1,1);
+  --md-sys-motion-easing-emphasized:cubic-bezier(.2,0,0,1);
+  --md-sys-motion-easing-emphasized-decelerate:cubic-bezier(.05,.7,.1,1);
+  --md-sys-motion-easing-emphasized-accelerate:cubic-bezier(.3,0,.8,.15);
+  --md-sys-motion-easing-spring:cubic-bezier(.34,1.4,.4,1);
+  --md-sys-motion-duration-short1:50ms;
+  --md-sys-motion-duration-short2:100ms;
+  --md-sys-motion-duration-short3:150ms;
+  --md-sys-motion-duration-short4:200ms;
+  --md-sys-motion-duration-medium1:250ms;
+  --md-sys-motion-duration-medium2:300ms;
+  --md-sys-motion-duration-medium3:350ms;
+  --md-sys-motion-duration-medium4:400ms;
+  --md-sys-motion-duration-long1:450ms;
+  --md-sys-motion-duration-long2:500ms;
+
+  /* ---- 8dp spacing rhythm ---- */
+  --md-sys-space-1:.25rem;
+  --md-sys-space-2:.5rem;
+  --md-sys-space-3:.75rem;
+  --md-sys-space-4:1rem;
+  --md-sys-space-5:1.25rem;
+  --md-sys-space-6:1.5rem;
+  --md-sys-space-8:2rem;
+  --md-sys-space-10:2.5rem;
+  --md-sys-space-12:3rem;
+  --md-sys-space-16:4rem;
+  color-scheme:light;
+}
+/* French: Fraunces becomes the character display font (same typescale roles) */
+html[lang=fr]{
+  --md-sys-typescale-display-large-font:"FARDisplayLatin","FARDisplay",serif;
+  --md-sys-typescale-display-medium-font:"FARDisplayLatin","FARDisplay",serif;
+  --md-sys-typescale-display-small-font:"FARDisplayLatin","FARDisplay",serif;
+  --md-sys-typescale-headline-large-font:"FARDisplayLatin","FARDisplay",serif;
+  --md-sys-typescale-headline-medium-font:"FARDisplayLatin","FARDisplay",serif;
+  --md-sys-typescale-headline-small-font:"FARDisplayLatin","FARDisplay",serif;
+  --md-sys-typescale-body-large-line-height:1.65;
 }
