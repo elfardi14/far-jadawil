@@ -350,3 +350,32 @@ dialog#lightbox::backdrop{background:color-mix(in srgb,var(--md-sys-color-scrim)
   .btn{padding:0 var(--md-sys-space-6)}
 }
 @media print{.site-header,.md-fab{display:none}}
+
+/* ===== Apple design layer (Yahya 2026-12-30) — direction: calm Apple neutrals,
+   FAR navy ink, one gold accent. Translucent chrome, system type feel,
+   large radii, soft depth, press feedback, reduced-motion/transparency. ===== */
+:root{--apple-bg:#f5f5f7;--apple-surface:#ffffff;--apple-ink:#1d1d1f;--apple-muted:#6e6e73;--apple-line:rgba(0,0,0,.08);--apple-navy:#102a43;--apple-gold:#c98f00}
+body{background:var(--apple-bg);color:var(--apple-ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",FARBody,system-ui,sans-serif;letter-spacing:0}
+h1,h2{letter-spacing:-.02em;line-height:1.08}
+.site-header{background:rgba(245,245,247,.72);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid var(--apple-line)}
+.hero{background:var(--apple-bg)!important;color:var(--apple-ink)}
+.hero::before{display:none}
+.hero-lead,.hero-info>div,.hero-image figcaption{color:var(--apple-muted)!important}
+.hero-info strong{color:var(--apple-ink)}
+.slogan{color:var(--apple-navy)}
+.btn{border-radius:980px;transition:transform .18s ease-out,box-shadow .18s ease-out}
+.btn:active{transform:scale(.97);border-radius:980px}
+.md-filled-button{background:var(--apple-navy);color:#fff;box-shadow:0 8px 24px rgba(16,42,67,.22)}
+.md-filled-tonal-button{background:#e8e8ed;color:var(--apple-ink)}
+.trial{background:#fff;color:var(--apple-navy);border:1px solid var(--apple-line)}
+.hero-image .window,.gallery-card,.shot,.md-card{border-radius:28px;box-shadow:0 18px 50px rgba(0,0,0,.10);border:1px solid var(--apple-line);overflow:hidden;background:var(--apple-surface)}
+.gallery-card img,.shot img{width:100%}
+.section.surface{background:var(--apple-surface)}
+.section-heading p,.download-meta{color:var(--apple-muted)}
+.final-cta.dark{background:var(--apple-navy)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.btn:active{transform:none}}
+@media (prefers-reduced-transparency:reduce),(prefers-contrast:more){.site-header{background:var(--apple-bg);-webkit-backdrop-filter:none;backdrop-filter:none}}
+.hero .slogan{color:#946904!important}
+.hero .download-meta,.hero .download-meta a{color:var(--apple-muted)!important}
+.hero-image::before{display:none!important}
+.hero-image img{width:100%;height:auto;aspect-ratio:1366/900;object-fit:cover;object-position:top}
