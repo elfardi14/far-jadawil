@@ -379,3 +379,25 @@ h1,h2{letter-spacing:-.02em;line-height:1.08}
 .hero .download-meta,.hero .download-meta a{color:var(--apple-muted)!important}
 .hero-image::before{display:none!important}
 .hero-image img{width:100%;height:auto;aspect-ratio:1366/900;object-fit:cover;object-position:top}
+
+/* ===== Contrast fix (Yahya 2026-12-31): colours must be clearly visible.
+   Bug: Apple layer forced .md-card white, so dark-section cards (privacy)
+   became white with pale inverse text — invisible. Restore navy/gold/sand. ===== */
+:root{--apple-muted:#45454c;--apple-line:rgba(16,42,67,.22)}
+body{background:#f7f2e7}
+.section.surface{background:#fffdf7}
+.section-heading p,.feature p,.proof-note,.download-meta{color:#33475c!important}
+.hero-lead,.hero-info>div,.hero-image figcaption{color:#33475c!important}
+.md-card{border:1px solid rgba(16,42,67,.20);box-shadow:0 14px 36px rgba(16,42,67,.14)}
+.feature-symbol{background:#f3d98b;color:#102a43;border:1px solid #c98f00}
+.dark,.section.dark,.final-cta.dark{background:#0c2238!important;color:#fff8ea!important}
+.dark h2,.dark h3,.dark strong{color:#ffffff!important}
+.dark p,.dark li,.dark .section-heading p,.dark figcaption{color:#dce8f2!important}
+.dark .md-card,.dark .privacy-point,.dark .level-panel{background:#173a5c!important;color:#fff8ea!important;border:1px solid rgba(243,217,139,.55)!important;box-shadow:0 18px 44px rgba(0,0,0,.35)}
+.dark .privacy-point p,.dark .level-panel p{color:#e6eef6!important}
+.dark .feature-symbol{background:#c98f00;color:#102a43;border-color:#f3d98b}
+.privacy-copy h2::after,.section-heading h2::after{background:#c98f00;height:.45rem}
+.mid-download{background:#0c2238!important;color:#fff8ea!important;border:1px solid rgba(243,217,139,.55)}
+.mid-download p{color:#dce8f2!important}
+.btn.md-filled-button{background:#102a43;color:#fff}
+.trial{background:#f3d98b;color:#102a43;border:1px solid #c98f00;font-weight:800}
